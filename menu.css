@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    width: auto;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(84, 4, 4) ;
+
+}
+
+.img{
+    width: 100px;
+    height: 50px;
+    margin-left: 70px;
+    background-size: cover;
+}
+.links{
+    margin-right: 150px;
+    display: flex;
+    gap: 40px;
+
+}
+.links a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+}
+a.active{
+    text-decoration: underline;
+}
+
+.cont{
+    background-color: rgb(42, 37, 37);
+    color: white;
+    width: auto;
+    height: 150vh;
+    padding-top: 20px;
+   
+}
+.cont h1{
+    text-align: center;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+.menu{
+    /* background-color: azure; */
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 80px;
+    margin-right: 50px;
+    gap: 40px;
+   
+}
+
+.card{
+    /* background-color: aqua; */
+    width: 400px;
+    height: 280px;
+}
+
+.card img{
+    width: 250px;
+    height: 180px;
+    border-radius: 50%;
+    margin-left: 80px;
+}
+.name{
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 600;
+    margin-top: 15px;
+    font-size: larger;
+}
+
+.desc1{
+    margin-left:80px ;
+    margin-top: 8px;
+}
+
+.desc2{
+   text-align: center;
+}
